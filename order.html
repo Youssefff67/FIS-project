@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocify | Order</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="order.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <nav>
+        <a href="home.html" class="logo">Grocify</a>
+        <ul>
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="offers.html" class="nav-link">Offers</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="order.html" class="btn">Order online</a>
+      </nav>
+
+      <main>
+        <div class="page-title">
+          <h1>Order Online</h1>
+          <p>Fill in your details and we will call you to confirm.</p>
+        </div>
+
+        <div class="content">
+          <div class="order-grid">
+            <div class="card">
+              <h2>Your order</h2>
+              <form class="order-form">
+                <label for="name">Full name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                />
+
+                <label for="phone">Phone number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="01xxxxxxxxx"
+                  required
+                />
+
+                <label for="address">Delivery address</label>
+                <input
+                  type="text"
+                  id="address"
+                  name="address"
+                  placeholder="Street, city, etc."
+                  required
+                />
+                <div class="items">
+                  <p class="form-hint">
+                    Set a quantity for each item you want. 0 means skip.
+                  </p>
+
+                  <h3>Products</h3>
+                  <div class="item-row">
+                    <label for="apples">Apples</label>
+                    <span class="item-price">60 EGP</span>
+                    <input
+                      type="number"
+                      id="apples"
+                      name="apples"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="bananas">Bananas</label>
+                    <span class="item-price">35 EGP</span>
+                    <input
+                      type="number"
+                      id="bananas"
+                      name="bananas"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="tomatoes">Tomatoes</label>
+                    <span class="item-price">15 EGP</span>
+                    <input
+                      type="number"
+                      id="tomatoes"
+                      name="tomatoes"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="milk">Milk</label>
+                    <span class="item-price">40 EGP</span>
+                    <input
+                      type="number"
+                      id="milk"
+                      name="milk"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="cheese">Cheese</label>
+                    <span class="item-price">90 EGP</span>
+                    <input
+                      type="number"
+                      id="cheese"
+                      name="cheese"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="bread">Bread</label>
+                    <span class="item-price">20 EGP</span>
+                    <input
+                      type="number"
+                      id="bread"
+                      name="bread"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="orange-juice">Orange Juice</label>
+                    <span class="item-price">45 EGP</span>
+                    <input
+                      type="number"
+                      id="orange-juice"
+                      name="orange-juice"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="mango-juice">Mango Juice</label>
+                    <span class="item-price">45 EGP</span>
+                    <input
+                      type="number"
+                      id="mango-juice"
+                      name="mango-juice"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="soft-drink">Soft Drink</label>
+                    <span class="item-price">20 EGP</span>
+                    <input
+                      type="number"
+                      id="soft-drink"
+                      name="soft-drink"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+
+                  <h3>Offers</h3>
+                  <div class="item-row">
+                    <label for="fresh-basket">Fresh Basket</label>
+                    <span class="item-price">88 EGP</span>
+                    <input
+                      type="number"
+                      id="fresh-basket"
+                      name="fresh-basket"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="breakfast-pack">Breakfast Pack</label>
+                    <span class="item-price">120 EGP</span>
+                    <input
+                      type="number"
+                      id="breakfast-pack"
+                      name="breakfast-pack"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                  <div class="item-row">
+                    <label for="drinks-pack">Drinks Pack</label>
+                    <span class="item-price">77 EGP</span>
+                    <input
+                      type="number"
+                      id="drinks-pack"
+                      name="drinks-pack"
+                      value="0"
+                      min="0"
+                    />
+                  </div>
+                </div>
+
+                <label for="notes">Notes (optional)</label>
+                <input
+                  type="text"
+                  id="notes"
+                  name="notes"
+                  placeholder="Anything we should know?"
+                />
+
+                <button type="submit" class="btn">Place order</button>
+              </form>
+            </div>
+
+            <div class="card">
+              <h2>How it works</h2>
+              <ol class="steps">
+                <li>Pick any items and the quantity you want.</li>
+                <li>Enter your name, phone and address.</li>
+                <li>We call you to confirm the order.</li>
+              </ol>
+              <p class="note">Payment is cash on delivery.</p>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p id="footer-info">
+          Fayoum university. 0123456789. Open 9:00 AM - 9:00 PM
+        </p>
+        <p id="footer-logo">Grocify</p>
+      </footer>
+    </div>
+  </body>
+</html>
