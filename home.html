@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocify</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <div class="page-container">
+
+        <nav>
+            <a href="home.html" class="logo">Grocify</a>
+            <ul>
+                <li><a href="home.html" class="nav-link" id="active">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="order.html" class="btn">Order online</a>
+        </nav>
+
+        <main>
+            <section class="hero">
+    <div class="hero-inner">
+        <div id="hero-text">
+            <h1 id="hero-title">Everything for your home, fresh and in one place</h1>
+            <p id="hero-description">Fresh vegetables, fruit, dairy and drinks at fair prices, delivered to your door.</p>
+            <div id="hero-buttons">
+                <a href="order.html" class="btn">Order Now</a>
+                <a href="products.html" class="btn" id="browse-products">Browse Products</a>
+            </div>
+        </div>
+        <img src="images/hero.jpg" alt="Basket full of fruits and vegetables" id="hero-image">
+    </div>
+</section>
+<section class="categories">
+    <div class="content">
+        <h2>Shop by Category</h2>
+        <ul class="category-grid">
+            <li>
+                <a href="products.html#fruits-vegetables" class="category-card">
+                    <img src="images/fruits.jpg" alt="Fresh fruits and vegetables">
+                    <span>Fruits &amp; Vegetables</span>
+                </a>
+            </li>
+            <li>
+                <a href="products.html#dairy-bakery" class="category-card">
+                    <img src="images/milk.jpg" alt="Milk, cheese and fresh bread">
+                    <span>Dairy &amp; Bakery</span>
+                </a>
+            </li>
+            <li>
+                <a href="products.html#drinks" class="category-card">
+                    <img src="images/juice.jpg" alt="Bottled juices and soft drinks">
+                    <span>Drinks</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</section>
+<section class="offers">
+    <div class="content">
+        <div class="section-header">
+            <h2>Featured Offers</h2>
+            <a href="offers.html" class="section-link">All offers</a>
+        </div>
+        <div class="offer-grid">
+            <article class="offer-card">
+                <p class="badge">-20%</p>
+                <img src="images/apples.jpg" alt="Red apples from the Fresh Basket offer">
+                <div class="offer-info">
+                    <h3>Fresh Basket</h3>
+                    <p class="offer-desc">1 kg apples, 1 kg bananas and 1 kg tomatoes.</p>
+                    <p class="offer-prices"><del>110 EGP</del> <span class="price">88 EGP</span></p>
+                    <a href="offers.html" class="btn">View offer</a>
+                </div>
+            </article>
+            <article class="offer-card">
+                <p class="badge">-20%</p>
+                <img src="images/bread.jpg" alt="Bread loaf from the Breakfast Pack offer">
+                <div class="offer-info">
+                    <h3>Breakfast Pack</h3>
+                    <p class="offer-desc">1 liter milk, cheese and a bread loaf.</p>
+                    <p class="offer-prices"><del>150 EGP</del> <span class="price">120 EGP</span></p>
+                    <a href="offers.html" class="btn">View offer</a>
+                </div>
+            </article>
+            <article class="offer-card">
+                <p class="badge">-30%</p>
+                <img src="images/orange-juice.jpg" alt="Orange juice from the Drinks Pack offer">
+                <div class="offer-info">
+                    <h3>Drinks Pack</h3>
+                    <p class="offer-desc">Orange juice, mango juice and cola.</p>
+                    <p class="offer-prices"><del>110 EGP</del> <span class="price">77 EGP</span></p>
+                    <a href="offers.html" class="btn">View offer</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+        </main>
+
+        <footer>
+            <p id="footer-info">Fayoum university. 0123456789. Open 9:00 AM - 9:00 PM</p>
+            <p id="footer-logo">Grocify</p>
+        </footer>
+
+    </div>
+</body>
+</html>
